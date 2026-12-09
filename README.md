@@ -1,8 +1,8 @@
 # One Instant Noodle Pack, One Genius Upgrade
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-2ea44f)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
-[![make.fun](https://img.shields.io/badge/make.fun-entry-blue)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
-[![make.fun](https://img.shields.io/badge/make.fun-judge--pilot-orange)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
+[![make.fun](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
+[![rank](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/emasinves0-commits/one-instant-noodle-genius-upgrade/rank.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
+[![reward](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/emasinves0-commits/one-instant-noodle-genius-upgrade/reward.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
 
 Entry for the make.fun bounty **One Instant Noodle Pack, One Genius Upgrade**:
 one mouth-watering plain-text sentence (max 180 characters) describing the
