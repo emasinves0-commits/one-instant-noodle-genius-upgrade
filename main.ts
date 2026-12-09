@@ -4,7 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const entry =
-  "Fry the seasoning packet in a spoon of oil for thirty seconds until it turns dark and toasty, then toss the noodles through it so every strand tastes caramelised, not powdered.";
+  "Pour two tablespoons of oil over crushed Sichuan peppercorns, chili flakes and minced garlic on the noodles, so they sizzle into a fragrant, tingling red oil glossing every strand.";
 
 const outPath = "/output/entry.txt";
 mkdirSync(dirname(outPath), { recursive: true });
